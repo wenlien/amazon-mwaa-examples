@@ -1,2 +1,2 @@
-sagemaker==1.72.0
+sagemaker==2.237.3
 s3fs==0.5.1
