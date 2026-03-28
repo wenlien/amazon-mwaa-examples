@@ -16,5 +16,5 @@
 grpcio==1.27.2
 cython==0.29.21
 pandas-gbq==0.13.3
-cryptography==3.3.2
+cryptography==46.0.6
 apache-airflow-backport-providers-amazon[google]
