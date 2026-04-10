@@ -29,10 +29,10 @@
     "@types/uuid": "9.0.8",
     "@typescript-eslint/eslint-plugin": "6.4.0",
     "@typescript-eslint/parser": "6.4.0",
-    "aws-cdk": "2.147.3",
+    "aws-cdk": "2.148.1",
     "aws-sdk-client-mock": "4.0.1",
     "aws-sdk-client-mock-jest": "4.0.1",
-    "esbuild": "0.20.2",
+    "esbuild": "0.25.0",
     "eslint": "8.56.0",
     "eslint-config-prettier": "9.1.0",
     "eslint-config-standard-with-typescript": "43.0.1",
@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-mwaa": "^3.632.0",
-    "aws-cdk-lib": "2.147.3",
+    "aws-cdk-lib": "2.189.1",
     "axios": "^1.7.4",
     "constructs": "10.3.0",
     "dotenv": "16.4.5"
