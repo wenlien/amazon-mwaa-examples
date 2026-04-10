@@ -35,7 +35,7 @@
     "@aws-sdk/client-mwaa": "^3.49.0",
     "adm-zip": "^0.5.5",
     "aws-jwt-verify": "^1.0.2",
-    "cookie": "^0.4.1"
+    "cookie": "^1.1.1"
   },
   "prettier": {
     "trailingComma": "es5",
